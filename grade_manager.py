@@ -1,6 +1,4 @@
-
 students = []
-
 
 # 1. Get student name
 def get_student_name():
@@ -12,7 +10,6 @@ def get_student_name():
             return name
         else:
             print("Student name cannot be empty.")
-
 
 # 2. Get and validate student marks
 def get_student_mark():
@@ -29,7 +26,6 @@ def get_student_mark():
         except ValueError:
             print("Invalid input. Please enter numbers only.")
 
-
 # 3. Calculate student grade
 def get_grade(mark):
 
@@ -43,7 +39,6 @@ def get_grade(mark):
         return "D"
     else:
         return "E"
-
 
 # 4. Add student details
 def add_student():
@@ -61,7 +56,6 @@ def add_student():
     students.append(student)
 
     print(f"\nStudent {name} added successfully!")
-
 
 # 5. Display student results
 def show_results():
@@ -82,7 +76,6 @@ def show_results():
         )
 
     print("=" * 40)
-
 
 # 6. Main menu
 def main():
@@ -108,7 +101,6 @@ def main():
 
         else:
             print("\nInvalid choice. Please select 1, 2 or 3.")
-
 
 # Start the program
 if __name__ == "__main__":
